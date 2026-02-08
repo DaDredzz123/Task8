@@ -1,0 +1,76 @@
+body{
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    background: #c9e1f5; 
+    
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.card-title{
+    margin: 0;
+}
+
+.calculator{
+    background: #1d3849;
+    padding: 20px;
+    border-radius: 10px; 
+    box-shadow: 10px 10px 20px black;
+}
+
+.calculator form input{
+    border: 0;
+    outline: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    box-shadow: -8px -8px 15px rgba(255,255,255,0.1), 5px 5px 15px rgba(0, 0, 0, 0.2);
+    background: transparent;
+    font-size: 22px;
+    color: #fff;
+    cursor: pointer;
+    margin: 10px;
+} 
+
+.calculator input[value="AC"]{
+    color: burlywood;
+}
+
+
+.calculator input[value="DE"]{
+    color: burlywood;
+}
+
+.calculator input[value="="]{
+    background: #3cdfff;
+    color: white;
+}
+
+form .textdisplay{
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 0;
+}
+
+form .textdisplay input{
+    background: #ffffff;
+    color: #000000;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: right;
+    flex: 1;
+    font-size: 45px;
+    box-shadow: none;
+}
+
+form input.equal{
+    width: 143px;
+}
